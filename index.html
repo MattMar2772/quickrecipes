@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuickBites</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">QuickBites</h1>
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="ingredients on hand..."
+    />
+    <button id="searchBtn">🔍</button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-image">
+      <span>Healthy Snack Ideas</span>
+    </div>
+    <button class="cta">EASY QUICK MEALS!</button>
+  </section>
+
+  <!-- Recipe Grid -->
+  <section class="recipes">
+    <h2>Section 1</h2>
+
+    <div class="grid" id="recipeGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <button>Home</button>
+    <button>Saved</button>
+    <button>Profile</button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
